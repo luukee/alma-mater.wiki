@@ -2,9 +2,7 @@ Welcome to the alma-mater wiki!
 
 ### Edits on the site
 
-Please make any edits on the staging site: https://resonant-stew.flywheelstaging.com/wp-admin. This way we can keep the live site unchanged until we are done testing our edits. Login info:
-* Username: flywheel
-* Password: red-spaghetti
+Please make any edits on the staging site: https://resonant-stew.flywheelstaging.com/wp-admin. This way we can keep the live site unchanged until we are done testing our edits. 
 
 If you want to change anything on a page (for example, the homepage)
 1. Make sure you are logged in to the staging site and visit the [homepage](https://resonant-stew.flywheelstaging.com/)
